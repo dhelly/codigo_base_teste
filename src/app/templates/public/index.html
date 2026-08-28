@@ -1,0 +1,51 @@
+{% extends "base.html" %}
+
+{% block title %}Início | MetricsHub - Painel de Métricas em Tempo Real{% endblock %}
+
+{% block content %}
+<div class="relative overflow-hidden pt-12 pb-24 lg:pt-20">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+        <div class="text-center max-w-3xl mx-auto space-y-6">
+            <span class="inline-flex items-center px-3 py-1 rounded-full text-xs font-semibold bg-brand-500/10 text-brand-400 border border-brand-500/20">
+                Plataforma Analítica v1.0
+            </span>
+            <h1 class="text-4xl sm:text-6xl font-extrabold tracking-tight text-white leading-tight">
+                Painel de Métricas & Inteligência Operacional
+            </h1>
+            <p class="text-lg sm:text-xl text-slate-400 leading-relaxed">
+                Monitore KPIs críticos, analise receitas em tempo real e visualize a distribuição de categorias com precisão e velocidade.
+            </p>
+            <div class="pt-4 flex flex-col sm:flex-row items-center justify-center gap-4">
+                <a href="/dashboard" id="cta-dashboard-btn" class="w-full sm:w-auto px-8 py-3.5 rounded-xl bg-gradient-to-r from-brand-600 to-indigo-600 hover:from-brand-500 hover:to-indigo-500 text-white font-semibold shadow-lg shadow-brand-500/25 transition duration-200 text-center">
+                    Ver Dashboard Interativo &rarr;
+                </a>
+            </div>
+        </div>
+
+        <!-- Highlights Grid -->
+        <div class="mt-20 grid grid-cols-1 md:grid-cols-3 gap-6">
+            <div class="p-6 rounded-2xl bg-surface-800/60 border border-surface-700/50 backdrop-blur-sm hover:border-brand-500/40 transition">
+                <div class="w-12 h-12 rounded-xl bg-brand-500/10 text-brand-400 flex items-center justify-center mb-4 text-xl">
+                    ⚡
+                </div>
+                <h3 class="text-lg font-semibold text-white mb-2">Desempenho Rápido</h3>
+                <p class="text-sm text-slate-400">Renderização ultrarrápida no servidor via FastAPI e Jinja2 com baixíssima latência.</p>
+            </div>
+            <div class="p-6 rounded-2xl bg-surface-800/60 border border-surface-700/50 backdrop-blur-sm hover:border-brand-500/40 transition">
+                <div class="w-12 h-12 rounded-xl bg-brand-500/10 text-brand-400 flex items-center justify-center mb-4 text-xl">
+                    📊
+                </div>
+                <h3 class="text-lg font-semibold text-white mb-2">Gráficos Interativos</h3>
+                <p class="text-sm text-slate-400">Visualizações ricas e interativas com Chart.js alimentadas por serviços estruturados.</p>
+            </div>
+            <div class="p-6 rounded-2xl bg-surface-800/60 border border-surface-700/50 backdrop-blur-sm hover:border-brand-500/40 transition">
+                <div class="w-12 h-12 rounded-xl bg-brand-500/10 text-brand-400 flex items-center justify-center mb-4 text-xl">
+                    🔒
+                </div>
+                <h3 class="text-lg font-semibold text-white mb-2">Arquitetura Segura</h3>
+                <p class="text-sm text-slate-400">Injeção de dependências pronta para controle granular de acesso e autenticação.</p>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}
