@@ -11,7 +11,7 @@ uv add <pacote>                            # Adiciona nova dependência de produ
 uv add --dev <pacote>                      # Adiciona dependência de desenvolvimento
 
 # Execução da Aplicação
-uv run uvicorn src.app.main:app --reload   # Inicia o servidor local de desenvolvimento (http://localhost:8000)
+uv run uvicorn src.app.main:app --port 8007 --reload   # Inicia o servidor local de desenvolvimento (http://localhost:8000)
 
 # Testes e Qualidade
 uv run pytest                              # Executa a suíte completa de testes
